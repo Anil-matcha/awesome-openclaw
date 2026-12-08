@@ -480,6 +480,7 @@ A curated list of community-built projects, tools, and integrations for OpenClaw
 | [yield-intelligence-skill](https://github.com/thebrierfox/yield-intelligence-skill) | - | Passive income portfolio analysis: US Treasury yield curves, dividend ETFs, REITs. Works standalone, no API key needed. BYOK. MIT. |
 | [moatmri-skill](https://github.com/thebrierfox/moatmri-skill) | - | AI disruption pressure analysis — 10-vector pressure map for businesses facing AI disruption. BYOK. MIT. |
 | [Agentic Signal](https://signal.agenticsignal.dev/docs) | NEW | Paid BTC/ETH DCA signal API — x402 USDC on Base, signed responses, proof/backtests. |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | NEW | MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) & Agent Skill for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with zero crypto-withdrawal endpoints |
 
 ### Development Workflows
 
