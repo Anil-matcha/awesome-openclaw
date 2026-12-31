@@ -325,6 +325,7 @@ OpenClaw supports the **Model Context Protocol (MCP)** — the open standard ado
 | [GitHub PR Review Automation](https://zenvanriel.nl/ai-engineer-blog/openclaw-github-pr-review-automation-guide/) | Blog | Automated code reviews |
 | [Creating AI Agent Workforce](https://o-mega.ai/articles/openclaw-creating-the-ai-agent-workforce-ultimate-guide-2026) | o-mega | Ultimate workforce guide |
 | [Pre-Launch Checklist](https://habr.com/en/articles/992720/) | Habr | Security & config checklist |
+| [Recover a video ad with OpenClaw and Fablo MCP](https://fabloads.com/blog/openclaw-fablo-mcp/) | Fablo | Configure remote OAuth and filter visible tools to find an existing cut without sending a second paid request. |
 
 ---
 
